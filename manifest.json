@@ -1,0 +1,12 @@
+{
+  "name": "Cha Khiao - เกมทายคำปาร์ตี้",
+  "short_name": "Cha Khiao",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0f3d2e",
+  "theme_color": "#0f3d2e",
+  "icons": [
+    { "src": "/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
